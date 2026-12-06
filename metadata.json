@@ -1,0 +1,6 @@
+{
+  "name": "LLM Colab Academy - Guide Pratique Débutant",
+  "description": "Dossier interactif et notebooks Colab pour apprendre les LLM pas à pas : architecture, prompt engineering, RAG, agents et exemples concrets exécutables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
